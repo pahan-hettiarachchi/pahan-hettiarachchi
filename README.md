@@ -40,15 +40,15 @@
 <!-- Replace the sample project names and descriptions before publishing. -->
 | Project | What it does |
 | :--- | :--- |
-| **Project One** | Add a short description of your best project. |
-| **Project Two** | Add a project that demonstrates your technical skills. |
-| **Project Three** | Add something you built to solve a practical problem. |
+| **Project One** | loading |
+| **Project Two** | loading |
+| **Project Three** | loading|
 
 ## 📡 Current focus
 
-- Building projects and improving my programming skills.
+- Building projects and improving my knowledge in cybersecurity.
 - Learning through hands-on practice and experimentation.
-- Writing clean, maintainable code.
+- Writing clean, maintainable code,test security.
 
 <p align="center">
   <img src="./assets/data-stream.gif" width="100%" alt="" />
