@@ -2,7 +2,7 @@
   <img src="./assets/neon-terminal.gif" alt="Animated neon green programming terminal" width="100%" />
 </p>
 
-<h1 align="center">Hey, I'm YOUR_NAME 👋</h1>
+<h1 align="center">Hey, I'm PAHAN👋</h1>
 <p align="center">
   Aspiring Developer • Tech Enthusiast • Lifelong Learner
 </p>
