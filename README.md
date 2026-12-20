@@ -54,10 +54,10 @@
   <img src="./assets/data-stream.gif" width="100%" alt="" />
 </p>
 
-## 🎮 Cannon Blast — Contribution Activity
+## 🎮⚡ My Coding Journey
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ARCADE-CONTRIBUTION%20SHOOTER-39FF14?style=for-the-badge&labelColor=0B1210&logo=github&logoColor=39FF14" alt="Arcade contribution shooter" />
+  <img src="https://img.shields.io/badge/GITHUB-MY%20CONTRIBUTIONS-39FF14?style=for-the-badge&labelColor=0B1210&logo=github&logoColor=39FF14" alt="My GitHub Contributions" />
 </p>
 
 <!-- Generate your animated SVG at https://man0dya.github.io/Readme-Contribution-Graph-Generator/ and save it as github-contribution-animation.svg in the repository root. -->
