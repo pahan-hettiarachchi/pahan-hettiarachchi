@@ -1,0 +1,32 @@
+
+name: Update Cannon Blast Animation
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-animation:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate Cannon Blast SVG
+        uses: Man0dya/Readme-Contribution-Graph-Generator@v1.2.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          speed: normal
+          max_targets: 75
+
+      - name: Save updated animation
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update contribution animation"
+          file_pattern: "*contribution-animation*.svg"
