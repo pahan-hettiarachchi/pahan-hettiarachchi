@@ -67,10 +67,6 @@
 </p>
 
 <p align="center">
-  <sub>Animation engine: <a href="https://github.com/Man0dya/Readme-Contribution-Graph-Generator">Cannon Blast by Man0dya</a></sub>
-</p>
-
-<p align="center">
   <img src="./assets/data-stream.gif" width="100%" alt="" />
 </p>
 
