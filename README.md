@@ -2,7 +2,7 @@
   <img src="./assets/neon-terminal.gif" alt="Animated neon green programming terminal" width="100%" />
 </p>
 
-<h1 align="center">Hey, I'm PAHAN👋</h1>
+<h1 align="center">Hey, I'm PAHAN 👋</h1>
 <p align="center">
   Aspiring Developer • Tech Enthusiast • Lifelong Learner
 </p>
@@ -40,15 +40,35 @@
 <!-- Replace the sample project names and descriptions before publishing. -->
 | Project | What it does |
 | :--- | :--- |
-| **Project One** | loading |
-| **Project Two** | loading |
-| **Project Three** | loading|
+| **Project One** | Loading... |
+| **Project Two** | Loading... |
+| **Project Three** | Loading... |
 
 ## 📡 Current focus
 
 - Building projects and improving my knowledge in cybersecurity.
 - Learning through hands-on practice and experimentation.
-- Writing clean, maintainable code,test security.
+- Writing clean, maintainable code and testing security.
+
+<p align="center">
+  <img src="./assets/data-stream.gif" width="100%" alt="" />
+</p>
+
+## 🎮 Cannon Blast — Contribution Activity
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ARCADE-CONTRIBUTION%20SHOOTER-39FF14?style=for-the-badge&labelColor=0B1210&logo=github&logoColor=39FF14" alt="Arcade contribution shooter" />
+</p>
+
+<!-- Generate your animated SVG at https://man0dya.github.io/Readme-Contribution-Graph-Generator/ and save it as github-contribution-animation.svg in the repository root. -->
+
+<p align="center">
+  <img src="./github-contribution-animation.svg" width="100%" alt="Animated spacecraft shooting my GitHub contribution graph" />
+</p>
+
+<p align="center">
+  <sub>Animation engine: <a href="https://github.com/Man0dya/Readme-Contribution-Graph-Generator">Cannon Blast by Man0dya</a></sub>
+</p>
 
 <p align="center">
   <img src="./assets/data-stream.gif" width="100%" alt="" />
