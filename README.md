@@ -63,7 +63,7 @@
 <!-- Generate your animated SVG at https://man0dya.github.io/Readme-Contribution-Graph-Generator/ and save it as github-contribution-animation.svg in the repository root. -->
 
 <p align="center">
-  <img src="./github-contribution-animation.svg" width="100%" alt="Animated spacecraft shooting my GitHub contribution graph" />
+  <img src="./github-contribution-animation-dark.svg" width="100%" alt="Animated spacecraft shooting my GitHub contribution graph" />
 </p>
 
 <p align="center">
