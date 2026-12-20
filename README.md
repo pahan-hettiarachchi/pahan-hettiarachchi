@@ -66,9 +66,6 @@
   <img src="./github-contribution-animation-dark.svg" width="100%" alt="Animated spacecraft shooting my GitHub contribution graph" />
 </p>
 
-<p align="center">
-  <img src="./assets/data-stream.gif" width="100%" alt="" />
-</p>
 
 <p align="center">
   <strong>Think it. Code it. Build it.</strong>
