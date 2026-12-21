@@ -4,7 +4,7 @@
 
 <h1 align="center">Hey, I'm PAHAN 👋</h1>
 <p align="center">
-  Aspiring Developer • Tech Enthusiast • Lifelong Learner
+  Cybersecurity Enthusiast • Python Developer • Building tools to learn how attacks and defenses actually work
 </p>
 
 <p align="center">
