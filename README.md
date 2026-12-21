@@ -15,11 +15,12 @@
 
 ## ⚡ About me
 
-- 🔭 I enjoy building practical projects and experimenting with technology.
-- 🌱 Learning new programming languages and development tools.
-- 💻 Interested in software development and solving real-world problems.
-- 🎯 Focused on improving one project at a time.
-
+- 🔐 Learning offensive and defensive security — currently working through Kali Linux, network scanning, and vulnerability analysis
+- 🐍 Building security-focused tools in Python, like **PhishLens**, a URL phishing-indicator scanner
+- 🧪 Practicing on legal platforms like TryHackMe and Hack The Box
+- 🛡️ Interested in penetration testing, malware analysis, and secure coding practices
+- 📚 Currently learning: [whatever you're actually studying — e.g. "network protocols", "Active Directory attacks", "web app security"]
+- 🎯 Goal: [e.g. "working toward a SOC analyst / pentester role" — fill with your actual direction]
 <br clear="both" />
 
 <p align="center">
