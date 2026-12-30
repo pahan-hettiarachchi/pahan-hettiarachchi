@@ -3,7 +3,7 @@
 
   <!-- cycle timer -->
   <rect id="cycleTimer" x="-10" y="-10" width="1" height="1" fill="none">
-    <animate id="cycle" attributeName="x" from="-10" to="-9" begin="0s;cycle.end+1s" dur="11.04s" fill="freeze"/>
+    <animate id="cycle" attributeName="x" from="-10" to="-9" begin="0s;cycle.end+1s" dur="11.71s" fill="freeze"/>
   </rect>
 
   <!-- Turret Cannon Platform & Housing -->
@@ -467,7 +467,12 @@
       <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s16.end" dur="0.2s" fill="freeze"/>
       <set attributeName="fill" to="#161b22" begin="s16.end+0.12s"/>
     </circle>
-    <circle cx="735" cy="35" r="6" fill="#161b22"/>
+    <circle cx="735" cy="35" r="6" fill="#9be9a8">
+      <set attributeName="fill" to="#9be9a8" begin="cycle.begin"/>
+      <animate attributeName="r" values="6;8.1;6" keyTimes="0;0.5;1" begin="s17.end" dur="0.2s" fill="freeze"/>
+      <set attributeName="fill" to="#161b22" begin="s17.end+0.12s"/>
+    </circle>
+    <circle cx="735" cy="49" r="6" fill="#161b22"/>
 
   <!-- bullets -->
   
@@ -997,6 +1002,37 @@
       <animate attributeName="cx" from="371" to="735" begin="cycle.begin+9.97s" dur="0.52s" fill="freeze"/>
       <animate attributeName="cy" from="124" to="21" begin="cycle.begin+9.97s" dur="0.52s" fill="freeze"/>
       <set attributeName="opacity" to="0" begin="s16.end"/>
+    </circle>
+    <!-- Bullet 17 -->
+    <circle cx="371" cy="124" r="1.5" fill="#fbbf24" opacity="0">
+      <set attributeName="opacity" to="0.3" begin="cycle.begin+10.68s"/>
+      <animate attributeName="cx" from="371" to="735" begin="cycle.begin+10.68s" dur="0.52s" fill="freeze"/>
+      <animate attributeName="cy" from="124" to="35" begin="cycle.begin+10.68s" dur="0.52s" fill="freeze"/>
+      <set attributeName="opacity" to="0" begin="s17.end"/>
+    </circle>
+    <circle cx="371" cy="124" r="2.6" fill="#fbbf24" opacity="0">
+      <set attributeName="opacity" to="0.55" begin="cycle.begin+10.66s"/>
+      <animate attributeName="cx" from="371" to="735" begin="cycle.begin+10.66s" dur="0.52s" fill="freeze"/>
+      <animate attributeName="cy" from="124" to="35" begin="cycle.begin+10.66s" dur="0.52s" fill="freeze"/>
+      <set attributeName="opacity" to="0" begin="s17.end"/>
+    </circle>
+    <circle cx="371" cy="124" r="5.5" fill="#fbbf24" opacity="0">
+      <set attributeName="opacity" to="0.35" begin="cycle.begin+10.64s"/>
+      <animate attributeName="cx" from="371" to="735" begin="cycle.begin+10.64s" dur="0.52s" fill="freeze"/>
+      <animate attributeName="cy" from="124" to="35" begin="cycle.begin+10.64s" dur="0.52s" fill="freeze"/>
+      <set attributeName="opacity" to="0" begin="s17.end"/>
+    </circle>
+    <circle cx="371" cy="124" r="3.6" fill="#fbbf24" opacity="0">
+      <set attributeName="opacity" to="1" begin="cycle.begin+10.64s"/>
+      <animate id="s17" attributeName="cx" from="371" to="735" begin="cycle.begin+10.64s" dur="0.52s" fill="freeze"/>
+      <animate attributeName="cy" from="124" to="35" begin="cycle.begin+10.64s" dur="0.52s" fill="freeze"/>
+      <set attributeName="opacity" to="0" begin="s17.end"/>
+    </circle>
+    <circle cx="371" cy="124" r="1.8" fill="#ffffff" opacity="0">
+      <set attributeName="opacity" to="0.95" begin="cycle.begin+10.64s"/>
+      <animate attributeName="cx" from="371" to="735" begin="cycle.begin+10.64s" dur="0.52s" fill="freeze"/>
+      <animate attributeName="cy" from="124" to="35" begin="cycle.begin+10.64s" dur="0.52s" fill="freeze"/>
+      <set attributeName="opacity" to="0" begin="s17.end"/>
     </circle>
 
   <!-- pops and particles -->
@@ -1578,5 +1614,39 @@
       <animate attributeName="cx" from="735" to="741.8" begin="s16.end" dur="0.22s" fill="freeze"/>
       <animate attributeName="cy" from="21" to="14.2" begin="s16.end" dur="0.22s" fill="freeze"/>
       <animate attributeName="opacity" values="1;0.7;0" keyTimes="0;0.5;1" begin="s16.end" dur="0.22s" fill="freeze"/>
+    </circle>
+    <circle cx="735" cy="35" r="6" fill="none" stroke="#ff9e64" stroke-width="2" opacity="0">
+      <set attributeName="opacity" to="1" begin="s17.end"/>
+      <animate attributeName="r" from="6" to="10.8" begin="s17.end" dur="0.25s" fill="freeze"/>
+      <animate attributeName="opacity" values="1;0.8;0" keyTimes="0;0.5;1" begin="s17.end" dur="0.25s" fill="freeze"/>
+    </circle>
+    <circle cx="735" cy="35" r="2.5" fill="#ffffff" opacity="0">
+      <set attributeName="opacity" to="1" begin="s17.end"/>
+      <animate attributeName="r" values="2.5;4.5;0" keyTimes="0;0.4;1" begin="s17.end" dur="0.2s" fill="freeze"/>
+      <animate attributeName="opacity" values="1;0.5;0" keyTimes="0;0.4;1" begin="s17.end" dur="0.2s" fill="freeze"/>
+    </circle>
+    <circle cx="735" cy="35" r="1.4" fill="#ff9e64" opacity="0">
+      <set attributeName="opacity" to="1" begin="s17.end"/>
+      <animate attributeName="cx" from="735" to="741.8" begin="s17.end" dur="0.22s" fill="freeze"/>
+      <animate attributeName="cy" from="35" to="41.8" begin="s17.end" dur="0.22s" fill="freeze"/>
+      <animate attributeName="opacity" values="1;0.7;0" keyTimes="0;0.5;1" begin="s17.end" dur="0.22s" fill="freeze"/>
+    </circle>
+    <circle cx="735" cy="35" r="1.4" fill="#ff9e64" opacity="0">
+      <set attributeName="opacity" to="1" begin="s17.end"/>
+      <animate attributeName="cx" from="735" to="728.2" begin="s17.end" dur="0.22s" fill="freeze"/>
+      <animate attributeName="cy" from="35" to="41.8" begin="s17.end" dur="0.22s" fill="freeze"/>
+      <animate attributeName="opacity" values="1;0.7;0" keyTimes="0;0.5;1" begin="s17.end" dur="0.22s" fill="freeze"/>
+    </circle>
+    <circle cx="735" cy="35" r="1.4" fill="#ff9e64" opacity="0">
+      <set attributeName="opacity" to="1" begin="s17.end"/>
+      <animate attributeName="cx" from="735" to="728.2" begin="s17.end" dur="0.22s" fill="freeze"/>
+      <animate attributeName="cy" from="35" to="28.2" begin="s17.end" dur="0.22s" fill="freeze"/>
+      <animate attributeName="opacity" values="1;0.7;0" keyTimes="0;0.5;1" begin="s17.end" dur="0.22s" fill="freeze"/>
+    </circle>
+    <circle cx="735" cy="35" r="1.4" fill="#ff9e64" opacity="0">
+      <set attributeName="opacity" to="1" begin="s17.end"/>
+      <animate attributeName="cx" from="735" to="741.8" begin="s17.end" dur="0.22s" fill="freeze"/>
+      <animate attributeName="cy" from="35" to="28.2" begin="s17.end" dur="0.22s" fill="freeze"/>
+      <animate attributeName="opacity" values="1;0.7;0" keyTimes="0;0.5;1" begin="s17.end" dur="0.22s" fill="freeze"/>
     </circle>
 </svg>
